@@ -163,3 +163,9 @@ docker compose down
 ## Segurança
 
 Instalação destinada a **uso local pessoal**. Não publique a porta sem autenticação. O upload aceita apenas imagens raster validadas; não aceita SVG nem URLs externas arbitrárias. Para material técnico, valide os dados produzidos pela IA antes de publicar. Respeite direitos autorais de imagens e políticas de uso das vozes.
+
+## Manutenção e governança
+
+Adriano de Lima Alves (@adrianoMe98) — desenvolvedor responsável pelas contribuições próprias e mantenedor deste repositório. Desenvolvimento assistido por IA, sob supervisão humana. Os direitos e créditos de terceiros são preservados.
+
+Consulte [instruções de desenvolvimento](AGENTS.md), [conformidade](COMPLIANCE.md), [segurança](SECURITY.md), [requisitos de privacidade](PRIVACY.md) e [contribuição](CONTRIBUTING.md). Essas políticas orientam o desenvolvimento; não constituem garantia ou certificação de conformidade legal.
